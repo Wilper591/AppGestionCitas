@@ -1,0 +1,6 @@
+<app-citas-form (nuevaCitaEvent)="onAgregarCita($event)"></app-citas-form>
+
+<app-citas-list 
+  [citas]="(citas$ | async) || []"
+  (borrarCita)="onEliminarCita($event)">
+</app-citas-list>
