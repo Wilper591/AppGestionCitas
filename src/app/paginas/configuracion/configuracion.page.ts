@@ -1,19 +1,8 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
-import {
-  IonContent,
-  IonHeader,
-  IonTitle,
-  IonToolbar,
-  IonButtons,
-  IonBackButton,
-  IonList,
-  IonToggle,
-  IonItem,
-  ToggleChangeEventDetail,
+import { IonContent, IonHeader, IonTitle, IonToolbar, IonButtons, IonBackButton, IonList, IonToggle, IonItem,
 } from '@ionic/angular/standalone';
-import { IonToggleCustomEvent } from '@ionic/core';
 import { ConfiguracionService } from '../../servicios/configuracion.service';
 
 @Component({
@@ -21,18 +10,7 @@ import { ConfiguracionService } from '../../servicios/configuracion.service';
   templateUrl: './configuracion.page.html',
   styleUrls: ['./configuracion.page.scss'],
   standalone: true,
-  imports: [
-    IonBackButton,
-    IonButtons,
-    IonContent,
-    IonHeader,
-    IonTitle,
-    IonToolbar,
-    CommonModule,
-    FormsModule,
-    IonList,
-    IonToggle,
-    IonItem,
+  imports: [ IonBackButton, IonButtons, IonContent, IonHeader, IonTitle, IonToolbar, CommonModule, FormsModule, IonList, IonToggle, IonItem,
   ],
 })
 export class ConfiguracionPage implements OnInit {

@@ -1,17 +1,7 @@
 import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule } from '@angular/router';
-import {
-  IonHeader,
-  IonToolbar,
-  IonTitle,
-  IonContent,
-  IonButtons,
-  IonButton,
-  IonIcon,
-  IonItem,
-  IonText,
-  IonRow,
+import {  IonHeader,  IonToolbar,  IonTitle,  IonContent,  IonButtons,  IonButton,  IonIcon,  IonItem,  IonText,  IonRow,
 } from '@ionic/angular/standalone';
 import { addIcons } from 'ionicons';
 import { addCircleOutline, settingsOutline, trash } from 'ionicons/icons';
@@ -23,19 +13,7 @@ import { ConfiguracionService } from '../servicios/configuracion.service';
   templateUrl: 'home.page.html',
   styleUrls: ['home.page.scss'],
   standalone: true,
-  imports: [
-    IonRow,
-    CommonModule,
-    IonHeader,
-    IonToolbar,
-    IonTitle,
-    IonContent,
-    IonButtons,
-    IonButton,
-    IonIcon,
-    RouterModule,
-    IonItem,
-    IonText,
+  imports: [  IonRow,  CommonModule,  IonHeader,  IonToolbar,  IonTitle,  IonContent,  IonButtons,  IonButton,  IonIcon,  RouterModule,  IonItem,  IonText,
   ],
 })
 export class HomePage implements OnInit {

@@ -1,12 +1,5 @@
 import { Component, OnInit, Output, EventEmitter } from '@angular/core';
-import {
-  IonItem,
-  IonText,
-  IonInput,
-  IonButton,
-  IonIcon,
-  IonList,
-} from '@ionic/angular/standalone';
+import { IonItem, IonText, IonInput, IonButton,  IonIcon, IonList,} from '@ionic/angular/standalone';
 import { FormsModule } from '@angular/forms';
 import { addIcons } from 'ionicons';
 import { addCircleOutline } from 'ionicons/icons';
@@ -17,14 +10,7 @@ import { Cita } from 'src/app/modelo/cita';
   templateUrl: './citas-form.component.html',
   styleUrls: ['./citas-form.component.scss'],
   standalone: true,
-  imports: [
-    IonList,
-    IonIcon,
-    IonButton,
-    IonInput,
-    IonItem,
-    IonText,
-    FormsModule,
+  imports: [  IonList,  IonIcon,  IonButton,  IonInput,  IonItem,  IonText,  FormsModule,
   ],
 })
 export class CitasFormComponent implements OnInit {

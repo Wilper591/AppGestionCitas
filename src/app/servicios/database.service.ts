@@ -18,14 +18,12 @@ export class DatabaseService {
       } else {
         this.db = await this.sqlite.createConnection('citas_db', false, 'no-encryption', 1, false);
       }
-
       await this.db.open();
-
       const schema = `CREATE TABLE IF NOT EXISTS citas (
         id INTEGER PRIMARY KEY AUTOINCREMENT, 
         cita TEXT NOT NULL, 
         autor TEXT NOT NULL
-      );`;
+        );`;
       await this.db.execute(schema);
     } catch (e) {
       console.error('Error al inicializar la BD:', e);
